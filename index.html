@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laundry-Mart</title>
+
+    <style>
+        body {
+            background-color: rgb(202, 129, 129);
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #0077b6;
+            padding: 20px;
+        }
+
+        h1 {
+            color: white;
+            text-align: center;
+            margin: 0;
+        }
+
+        h2 {
+            color: #003566;
+        }
+
+        p {
+            color: rgb(0, 0, 67);
+            line-height: 1.6;
+        }
+
+        section {
+            background-color: white;
+            margin: 20px;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 2px 8px rgba(0,0,0,0.2);
+        }
+
+        img {
+            width: 300px;
+            border-radius: 10px;
+        }
+
+        /* Table Styling */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+            margin-top: 15px;
+        }
+
+        table, th, td {
+            border: 2px solid black;
+        }
+
+        th {
+            background-color: #0077b6;
+            color: white;
+            text-align: left;
+            padding: 10px;
+        }
+
+        td {
+            background-color: #f1f8ff;
+            padding: 10px;
+        }
+
+        tr:nth-child(even) {
+            background-color: #dceeff;
+        }
+
+        /* Form Styling */
+        form {
+            display: flex;
+            flex-direction: column;
+        }
+
+        input {
+            padding: 10px;
+            margin-bottom: 15px;
+        }
+
+        button {
+            background-color: #0077b6;
+            color: white;
+            border: none;
+            padding: 12px;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+
+        button:hover {
+            background-color: #023e8a;
+        }
+
+        footer {
+            background-color: black;
+            color: white;
+            text-align: center;
+            padding: 15px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>Welcome to Laundry-Mart</h1>
+    </header>
+
+    <section>
+        <h2>About Us</h2>
+
+        <p>
+            Welcome to Laundry Wallah / Laundry Mart, your trusted laundry
+            service provider. We offer premium washing, ironing, dry cleaning,
+            stain removal, express delivery, and garment care services.
+            Our mission is to provide fast, affordable, and reliable
+            laundry solutions while ensuring customer satisfaction.
+        </p>
+    </section>
+
+    <section>
+        <h2>Our Laundry</h2>
+
+        <img src="https://images.unsplash.com/photo-1582735689369-4fe89db7114c"
+             alt="Laundry Image">
+    </section>
+
+    <section>
+        <h2>Our Services</h2>
+
+        <ul>
+            <li>Washing and Drying</li>
+            <li>Ironing and Folding</li>
+            <li>Dry Cleaning</li>
+            <li>Stain Removal</li>
+            <li>Express Service</li>
+            <li>Special Garment Care</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Price List</h2>
+
+        <table>
+            <tr>
+                <th>Service</th>
+                <th>Price</th>
+            </tr>
+
+            <tr>
+                <td>Washing and Drying</td>
+                <td>₹10</td>
+            </tr>
+
+            <tr>
+                <td>Ironing and Folding</td>
+                <td>₹5</td>
+            </tr>
+
+            <tr>
+                <td>Dry Cleaning</td>
+                <td>₹20</td>
+            </tr>
+        </table>
+    </section>
+
+    <section>
+        <h2>Book Now</h2>
+
+        <form>
+            <label>Name</label>
+            <input type="text" required>
+
+            <label>Email</label>
+            <input type="email" required>
+
+            <label>Phone</label>
+            <input type="tel" required>
+
+            <button type="submit">Book Service</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>Contact us at: info@laundrymart.com</p>
+    </footer>
+
+</body>
+</html>
